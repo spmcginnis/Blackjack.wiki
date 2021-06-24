@@ -1,4 +1,3 @@
-What game(s)?
 Blackjack – good starter, easy AI
 - Player(s) and Dealer; Players vs. Dealer
 - Multiple decks (as a toggle)
